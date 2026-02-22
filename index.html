@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fasting App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="main-nav" class="navbar navbar-expand-lg navbar-light bg-light">
+      <a class="navbar-brand" href="#"
+        ><img src="./images/navigation-logo.png" id="nav-logo" alt=""
+      /></a>
+      <div id="main-nav-text">Hilal Time</div>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-toggle="collapse"
+        data-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-item nav-link nav-active" href="#">Home</a>
+          <a class="nav-item nav-link" href="#">Contact</a>
+          <a class="nav-item nav-link" href="#">About</a>
+          <a class="nav-item nav-link" href="#">Rate</a>
+        </div>
+      </div>
+    </nav>
+    <div id="main-image">
+      <div id="main-page-div-image">
+        <img src="./images/logo.png" id="main-page-image" alt="" />
+      </div>
+      <div id="heading">Ramadan Mubarak</div>
+      <!-- <div class="dropdown">
+        <button
+          class="btn btn-secondary"
+          type="button"
+          id="dropdownMenu2"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        >
+          Countdown to Eid ul Fitr 2026
+        </button>
+      </div> -->
+      <div id="dropdown">
+        <select id="select-count">
+          Count Down to Eid
+          <option value="Count Down to Eid-ul-Fitr 2026">
+            Count Down to Eid-ul-Fitr 2026
+          </option>
+          <option class="option-style" value="Count Down to 1st Muharram 2026">Count Down to 1st Muharram 2026</option>
+          <option class="option-style" value="Count Down to 9th Muharram 2026">Count Down to 9th Muharram 2026</option>
+          <option class="option-style" value="Count Down to 12 Rabi Ul Awwal 2026">Count Down to 12 Rabi Ul Awwal 2026</option>
+          <option class="option-style" value="Count Down to Day Of Arafah 2026">Count Down to Day Of Arafah 2026</option>
+          <option class="option-style" value="Count Down to Eid-ul-Adha 2026">Count Down to Eid-ul-Adha 2026</option>
+    
+        </select>
+      </div>
+      <button onclick="getValue()" id="count-down">Count Down</button>
+
+      <div id="days">
+        <div id="all-remain">
+          <div id="days-remain">
+            <span id="number-of-days"></span>
+            <span>Days</span>
+          </div>
+          <div id="hours-remain">
+            <span id="number-of-hours"></span>
+            <span>Hours</span>
+          </div>
+          <div id="min-remain">
+            <span id="number-of-minutes"></span>
+            <span>Minutes</span>
+          </div>
+          <div id="sec-remain">
+            <span id="number-of-seconds"></span>
+            <span>Seconds</span>
+          </div>
+        </div>
+        <div id="last-narration">
+          Remaining Until Eid-ul-Fitr 2026 (Expected 21-March-2026)
+        </div>
+      </div>
+      <div class="image-slider">
+        <img src="./images/tasbeeh-01.png" alt="" class="imageslide" />
+        <img src="./images/tasbeeh-02.png" alt="" class="imageslide" />
+        <img src="./images/tasbeeh-03.png" alt="" class="imageslide" />
+        <img src="./images/tasbeeh-04.png" alt="" class="imageslide" />
+      </div>
+      <div id="search-date">
+        <div id="user-notice">
+          Enter a date in YYYY-MM-DD format (e.g., 2026-2-22);
+        </div>
+        <div id="input-field">
+          <img src="./images/search.png" alt="" />
+          <input
+            type="text"
+            id="search-bar-value"
+            placeholder="Enter Date to Find Details..."
+          />
+          <button onclick="userDate()" id="search-button">Search</button>
+        </div>
+      </div>
+      <div id="date-both">
+        <div id="islamic-date">
+          <div id="islamic-date-heading">Islamic Date</div>
+          <div id="islamic-date-text"></div>
+        </div>
+        <div id="greg-date">
+          <div id="greg-date-heading">Gregorian Date</div>
+          <div id="greg-date-text"></div>
+        </div>
+      </div>
+      <div id="roza-both">
+        <div id="sehri-time">
+          <div id="sehri-time-heading">Sehri Ends at</div>
+          <div id="sehri-time-text">
+            <img src="./images/clock.png" id="sehri-clock" alt="" /><span
+              id="sehri-time-actual"
+            ></span>
+          </div>
+        </div>
+
+        <div id="iftari-time">
+          <div id="iftari-time-heading">Iftar Starts at</div>
+          <div id="iftari-time-text">
+            <img src="./images/food.png" id="iftari-food" alt="" /><span
+              id="iftari-time-actual"
+            ></span>
+          </div>
+        </div>
+      </div>
+      <div id="roza-duration"></div>
+      <div id="prayer-image-time">
+        <div id="kid-praying-image">
+          <div id="arabic-text">اَلصَّلَاةُ عِمَادُ الدِّينِ</div>
+          <div id="english-text">Prayer is the pillar of religion.</div>
+          <img src="./images/kid praying.png" alt="" />
+        </div>
+        <div id="prayer-time">
+          <div id="prayer-time-heading">Prayer Timing</div>
+          <div id="prayer-time-fajr">
+            <div>Fajr:</div>
+            <div id="fajr-time"></div>
+          </div>
+          <div id="prayer-time-zohr">
+            <div>Zohr:</div>
+            <div id="zohr-time"></div>
+          </div>
+          <div id="prayer-time-asr">
+            <div>Asr:</div>
+            <div id="asr-time"></div>
+          </div>
+          <div id="prayer-time-magrib">
+            <div>Magrib:</div>
+            <div id="magrib-time"></div>
+          </div>
+          <div id="prayer-time-isha">
+            <div>Isha:</div>
+            <div id="isha-time"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="bg-body-tertiary text-center">
+      <div
+        class="text-center p-3"
+        style="background-color: rgba(0, 0, 0, 0.05)"
+      >
+        © 2026 Copyright
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,427 @@
+:root {
+    --lightestgreen: #eff0e2;
+    --darkgreen: #0e3818;
+    --lightbiscuit: #fdfaf5;
+    --green: #7fc04b;
+    --flaggreen: #669044;
+    --lightyellow: #fbcb69;
+    --lightgrey: #ebe8d7;
+}
+
+#main-nav {
+    background: rgba(6, 78, 59, 0.6) !important;
+    height: 15vh;
+    display: flex;
+}
+
+#nav-logo {
+    width: 100%;
+    height: 15vh;
+    position: relative;
+    left: 40%;
+}
+
+#main-nav-text {
+    font-size: 30px;
+    font-family: "Arial Rounded MT Bold";
+    color: white;
+    margin-left: 20px;
+}
+
+#navbarNavAltMarkup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar-nav {
+    display: flex;
+    justify-content: center;
+}
+
+.navbar-nav a {
+    position: relative;
+    right: 90px;
+    margin-left: 30px;
+    color: white;
+    font-size: 20px;
+}
+
+.nav-active {
+    text-decoration: underline;
+}
+
+#main-image {
+    background: linear-gradient(135deg, #e8f5e9, #a5d6a7);
+    width: 100%;
+    /*Hatani hai*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#heading {
+    color: darkgreen;
+    font-size: 60px;
+    font-family: "Segoe Script";
+    width: 50%;
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    align-items: flex-end;
+}
+#dropdownMenu2{
+    background: rgba(6, 78, 59, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+#main-page-div-image {
+    display: flex;
+    width: 15%;
+}
+
+#main-page-image {
+    width: 100%;
+}
+
+#dropdown {
+    width: 40%;
+}
+#dropdown:hover{
+    scale: 1.05;
+}
+.btn-secondary {
+    width: 100%;
+}
+
+.dropdown-menu li {
+    width: 505px;
+    display: flex;
+}
+
+.dropdown-menu li button:hover {
+    background-color: var(--darkgreen);
+    color: var(--lightgrey);
+}
+#dropdown{
+    width: 40%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#select-count{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    padding-left: 7px;
+        background: rgb(103, 169, 147);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    /* border: 1px solid rgba(255, 255, 255, 0.4); */
+    color: white;
+}
+#select-count:hover{
+    cursor: pointer;
+}
+#select-count option{
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+}
+#count-down{
+    border: 1px solid var(--lightgrey);
+    background-color: var(--green);
+    color: white;
+    border-radius: 50px;
+    padding: 6px 10px;
+    margin-top: 10px;
+}
+#count-down:hover {
+    scale: 1.07;
+    background-color: #6ea342;
+}
+
+#days {
+    width: 40%;
+    height: 30vh;
+    position: relative;
+    top: 50px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#last-narration {
+    font-size: 15px;
+    position: relative;
+    top: 15px;
+    color: rgb(105, 110, 105);
+}
+
+#all-remain {
+    display: flex;
+    flex-direction: row;
+    color: darkgray;
+}
+
+#days-remain,
+#hours-remain,
+#min-remain,
+#sec-remain {
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30px;
+    color: #064e3b;
+}
+
+#all-remain span {
+    margin-top: -6px;
+}
+
+#search-date {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 20vh;
+}
+#user-notice{
+    margin-top: 90px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: var(--darkgreen);
+}
+#input-field {
+    width: 100%;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    border: 2px solid #f0f0f0;
+    border-radius: 8px;
+}
+#input-field:focus{
+    border: none;
+}
+#search-date #input-field img {
+    width: 5%;
+    height: 4vh;
+    position: relative;
+    top: 5px;
+}
+
+#search-date #input-field input {
+    width: 100%;
+    height: 6vh;
+    border-radius: 6px;
+    border: 1px solid var(--lightestgreen);
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-left: 10px;
+}
+
+#search-date #input-field button {
+    border-radius: 6px;
+    height: 6vh;
+    border: 1px solid var(--lightgrey);
+    background-color: var(--green);
+    color: white;
+}
+
+#search-date #input-field button:hover {
+    scale: 1.07;
+    background-color: #6ea342;
+}
+
+#date-both {
+    margin-top: 50px;
+    width: 50%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid #ecebeb;
+    border-radius: 8px;
+}
+
+#islamic-date,
+#greg-date {
+    width: 40%;
+    height: 10vh;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+#islamic-date-heading,
+#islamic-date-text,
+#greg-date-heading,
+#greg-date-text {
+    color: rgb(3, 120, 3);
+    font-size: 17px;
+}
+#roza-both {
+    margin-top: 40px;
+    width: 50%;
+    height: 20vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#sehri-time,
+#iftari-time{
+    width: 40%;
+    height: 16vh;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 10px;
+}
+#sehri-time-heading, #iftari-time-heading{
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: rgba(255,255,255,0.5);
+    color: var(--darkgreen);
+    padding: 5px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+#sehri-clock{
+    width: 40px;
+}
+#iftari-food{
+    width: 70px;
+    height: 12vh;
+    position: relative;
+    bottom: 7px;
+}
+#sehri-time-text, #iftari-time-text{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+#sehri-time-text span{
+    color: var(--darkgreen);
+    font-size: 25px;
+    margin: 0px 15px;
+}
+#iftari-time-text span{
+    color: var(--darkgreen);
+    font-size: 25px;
+    margin: 0px 15px;
+    position: relative;
+    bottom: 6px;
+}
+#roza-duration{
+    width: 30%;
+    height: 4vh;
+    margin-top: 15px;
+    color: var(--darkgreen);
+    font-weight: bold;
+    background: rgba(127, 192, 75, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#prayer-image-time{
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+
+}
+#arabic-text{
+    font-size: 40px;
+    color: green;
+}
+#english-text{
+    font-size: 25px;
+    color: #C9A227;
+}
+#kid-praying-image img{
+    width: 100%;
+}
+#kid-praying-image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#prayer-time, #kid-praying-image{
+    width: 40%;
+    height: 60vh;
+    margin-top: 35px;
+}
+#prayer-time-heading{
+    height: 8vh;
+    font-size: 25px;
+    color: white;
+    background-color: var(--green);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#prayer-time-fajr, #prayer-time-zohr, #prayer-time-asr, #prayer-time-magrib, #prayer-time-isha{
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c0cbb7;
+    border-bottom: 1px solid white;
+}
+#prayer-time-fajr div, #prayer-time-zohr div, #prayer-time-asr div, #prayer-time-magrib div, #prayer-time-isha div{
+    width: 200px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(13, 105, 13);
+}
+#prayer-time-isha{
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.image-slider{
+    position: relative;
+    top: 60px;
+    width: 500px;
+    height: 40vh;
+}
+.image-slider img{
+    width: 100%;
+    height: 100%;
+}
